@@ -14,6 +14,6 @@ spec:
     spec:
       containers:
         - name: admin
-          image: yourname/admin:latest
+          image: stranger687/admin:latest
           ports:
             - containerPort: 5002

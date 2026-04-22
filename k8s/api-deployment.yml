@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: api
-          image: yourname/api:latest
+          image: stranger687/api:latest
           ports:
             - containerPort: 5001
 
