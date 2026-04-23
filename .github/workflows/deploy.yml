@@ -41,7 +41,11 @@ jobs:
           script: |
             cd devops-k8s-project
 
-            git pull origin main
+            git fetch origin
+
+            git reset --hard origin/main
+
+            git clean -fd
 
             kubectl apply -f k8s/
 
